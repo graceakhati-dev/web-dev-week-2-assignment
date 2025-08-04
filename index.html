@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!-- This declares the type of document. HTML5 is the current standard. -->
+
+<html lang="en">
+<!-- The opening HTML tag. 'lang="en"' specifies that the language is English. -->
+
+<head>
+  <!-- The head section contains information about the webpage that isn't shown directly on the page. -->
+  <meta charset="UTF-8">
+  <!-- Sets the character encoding so all text displays correctly. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Ensures the site looks good on all screen sizes, especially phones. -->
+  <title>Wonderland Form </title>
+  <!-- This sets the title of the webpage that appears in the browser tab. -->
+</head>
+
+<body style="background-color: #f5f5dc; font-family: Arial, sans-serif; padding: 20px;">
+  <!-- The body is where all the content that shows on the webpage goes. -->
+  <!-- This body has a soft beige background, simple font, and padding for spacing. -->
+
+  <h1 style="color: darkgreen;">✈️ Wonderland Travel Checklist</h1>
+  <!-- Main heading of the page in dark green with a plane emoji. -->
+
+  <h2>1. Countries You’d Love to Visit</h2>
+  <!-- Subheading for a list of dream destinations. -->
+  <ol>
+    <!-- Ordered list (numbered). -->
+    <li>Jamaica</li>
+    <li>Spain</li>
+    <li>France</li>
+    <li>South Africa</li>
+  </ol>
+
+  <h2>2. What’s In Your Travel Bag?</h2>
+  <!-- Subheading for items to pack. -->
+  <ul>
+    <!-- Unordered list (bullets). -->
+    <li>Sunglasses</li>
+    <li>Sunscreen</li>
+    <li>Lotion</li>
+    <li>Scarf</li>
+    <li>Portable Fan</li>
+    <li>Camera</li>
+    <li>Tripod</li>
+    <li>Sandals</li>
+    <li>Sundresses</li>
+    <li>Bikini</li>
+    <li>Water Bottle</li>
+  </ul>
+
+  <h2>3. Travel Tips</h2>
+  <!-- Subheading for helpful advice. -->
+  <dl>
+    <!-- Definition list: useful for terms and their explanations. -->
+    <dt>Pack Light</dt>
+    <!-- Term (title of tip). -->
+    <dd>Choose versatile pieces that can be styled in multiple ways. Roll your clothes to save space!</dd>
+    <!-- Description (details of tip). -->
+
+    <dt>Stay Hydrated</dt>
+    <dd>Always carry a refillable water bottle, especially when visiting sunny destinations.</dd>
+  </dl>
+
+  <h2>4. My Top 3 Picks</h2>
+  <!-- Subheading for top 3 favorite destinations. -->
+  <ol>
+    <li>Jamaica</li>
+    <li>South Africa</li>
+    <li>Spain</li>
+  </ol>
+
+  <h2>5. Image of a Dream Destination</h2>
+  <!-- Subheading for a travel photo. -->
+  <img src="https://images.pexels.com/photos/33286658/pexels-photo-33286658.jpeg" alt="Tropical Destination" style="width: 600px; height: auto;">
+  <!-- Image with a fixed width and automatic height. -->
+
+  <h2>6. Watch a Travel Clip</h2>
+  <!-- Subheading for a travel video. -->
+  <video controls style="width: 600px; height: auto;">
+    <!-- Adds a video player with controls. -->
+    <source src="https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_24fps.mp4" type="video/mp4">
+    <!-- Source of the video. -->
+    Your browser does not support the video tag.
+    <!-- Message if browser can't play video. -->
+  </video>
+
+  <h2>7. Calming Travel Audio</h2>
+  <!-- Subheading for background audio. -->
+  <audio controls>
+    <!-- Adds an audio player with play/pause controls. -->
+    <source src="travel-vibes.mp3" type="audio/mpeg">
+    <!-- Audio file name and format (MP3). Make sure 'travel-vibes.mp3' is in the same folder as this file. -->
+    Your browser does not support the audio element.
+    <!-- Message if browser can't play audio. -->
+  </audio>
+
+  <h2>8. Share Your Travel Plan</h2>
+  <!-- Subheading for a form where users can input their travel details. -->
+  <form action="/submit" method="post" enctype="multipart/form-data">
+    <!-- Form element. 'action' is where data goes, 'method' is how it sends data. -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" required><br><br>
+    <!-- Text input for name, required before submitting. -->
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    <!-- Email input field. -->
+
+    <label for="destination">Where are you going next?</label><br>
+    <input type="text" id="destination" name="destination"><br><br>
+    <!-- Text input for travel destination. -->
+
+    <label for="passport">Upload Passport Scan</label><br>
+    <input type="file" id="passport" name="passport"><br><br>
+    <!-- File upload input for uploading a scanned passport. -->
+
+    <label for="reason">Why did you pick this destination?</label><br>
+    <textarea id="reason" name="reason" rows="4" cols="50" placeholder="Because it sings to my soul..."></textarea><br><br>
+    <!-- Text area for longer responses with a placeholder message. -->
+
+    <input type="submit" value="Submit Travel Plan">
+    <!-- Submit button for sending the form. -->
+  </form>
+
+</body>
+</html>
